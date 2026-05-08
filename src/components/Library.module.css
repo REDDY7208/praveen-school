@@ -1,0 +1,21 @@
+.section { background: var(--cream); padding: 6rem 2rem; }
+.container { max-width: 1100px; margin: 0 auto; }
+.grid { display: grid; grid-template-columns: 1fr 1.1fr; gap: 4rem; align-items: start; }
+.imgCol { display: flex; flex-direction: column; gap: 1rem; }
+.imgMain { height: 300px; border-radius: 16px; background-size: cover; background-position: center; }
+.imgSub { height: 180px; border-radius: 12px; background-size: cover; background-position: center; }
+.tag { font-size: 0.7rem; letter-spacing: 0.15em; text-transform: uppercase; color: var(--gold); font-weight: 700; margin-bottom: 0.5rem; }
+.title { font-family: 'Cormorant Garamond', serif; font-size: 2.2rem; color: var(--navy); line-height: 1.15; margin-bottom: 1rem; }
+.desc { font-size: 0.875rem; color: var(--muted); line-height: 1.8; margin-bottom: 1.75rem; }
+.statsRow { display: grid; grid-template-columns: repeat(4,1fr); gap: 0.75rem; margin-bottom: 2rem; }
+.stat { background: var(--navy); border-radius: 10px; padding: 0.875rem 0.75rem; text-align: center; }
+.statNum { font-family: 'Cormorant Garamond', serif; font-size: 1.3rem; color: var(--gold2); font-weight: 700; display: block; }
+.statLbl { font-size: 0.65rem; color: rgba(255,255,255,0.5); text-transform: uppercase; letter-spacing: 0.07em; margin-top: 0.2rem; display: block; }
+.catLabel { font-size: 0.7rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); font-weight: 600; margin-bottom: 0.875rem; }
+.catRow { margin-bottom: 0.75rem; }
+.catMeta { display: flex; justify-content: space-between; margin-bottom: 0.3rem; }
+.catName { font-size: 0.825rem; color: var(--text); font-weight: 500; }
+.catCount { font-size: 0.75rem; color: var(--gold); font-weight: 600; }
+.bar { height: 4px; background: var(--border); border-radius: 4px; }
+.barFill { height: 100%; background: linear-gradient(90deg, var(--gold), var(--gold2)); border-radius: 4px; }
+@media (max-width: 768px) { .grid { grid-template-columns: 1fr; } .imgCol { display: none; } }

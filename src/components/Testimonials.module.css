@@ -1,0 +1,24 @@
+.section { position: relative; padding: 6rem 2rem; overflow: hidden; }
+.strip {
+  position: absolute; inset: 0;
+  background-size: cover; background-position: center;
+}
+.stripOverlay {
+  position: absolute; inset: 0;
+  background: var(--navy);
+  opacity: 0.93;
+}
+.container { position: relative; z-index: 1; max-width: 1100px; margin: 0 auto; }
+.tag { font-size: 0.7rem; letter-spacing: 0.15em; text-transform: uppercase; color: var(--gold2); font-weight: 700; margin-bottom: 0.5rem; text-align: center; }
+.title { font-family: 'Cormorant Garamond', serif; font-size: 2.4rem; color: white; line-height: 1.15; margin-bottom: 0.75rem; text-align: center; }
+.sub { color: rgba(255,255,255,0.55); font-size: 0.9rem; text-align: center; max-width: 500px; margin: 0 auto 3rem; line-height: 1.7; }
+.grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 1.5rem; }
+.card { background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.1); border-radius: 16px; padding: 1.75rem; backdrop-filter: blur(8px); transition: background 0.2s; }
+.card:hover { background: rgba(255,255,255,0.1); }
+.stars { color: var(--gold2); font-size: 0.85rem; margin-bottom: 1rem; letter-spacing: 0.1em; }
+.quote { font-size: 0.875rem; color: rgba(255,255,255,0.8); line-height: 1.75; font-style: italic; margin-bottom: 1.5rem; }
+.author { display: flex; align-items: center; gap: 0.875rem; }
+.avatar { width: 44px; height: 44px; border-radius: 50%; object-fit: cover; border: 2px solid rgba(212,151,58,0.5); }
+.name { font-size: 0.85rem; font-weight: 700; color: white; }
+.role { font-size: 0.72rem; color: rgba(255,255,255,0.5); margin-top: 0.15rem; }
+@media (max-width: 768px) { .grid { grid-template-columns: 1fr; } }
